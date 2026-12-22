@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { HookLogo } from "@/components/hook-logo";
+import { siteConfig } from "@/lib/config";
 
 
 const links = {
@@ -100,6 +101,9 @@ export function Footer() {
         <div className="mt-16 pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-foreground">
           <p>
             © {new Date().getFullYear()} Hookraft. All rights reserved.
+          </p>
+          <p>
+            Discord: <span className="text-foreground">{siteConfig.discordUsername}</span>
           </p>
         </div>
       </div>

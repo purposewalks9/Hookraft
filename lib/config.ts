@@ -4,6 +4,7 @@ export const siteConfig = {
   ogImage: "https://res.cloudinary.com/do4b0rrte/image/upload/v1774660658/Hookraft_Light_t2esda.png",
   description:
     "Hookraft is a collection of composable React hooks for managing async flows, task queues, authentication, and undo/redo state. Build complex application logic that is predictable, maintainable, and easy to reason about.",
+  discordUsername: "purpose_walker",
   links: {
     tom: "https://x.com/purpose_walker",
     x: "https://x.com/intent/follow?screen_name=purpose_walker",
