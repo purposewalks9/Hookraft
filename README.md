@@ -66,6 +66,7 @@ When developers use Hookraft, they are no longer writing messy state logic. **Th
 Built and maintained by **purposewalks9** — a developer focused on building clean, developer-first tools for the React ecosystem.
 
 - 🐦 Twitter — [@purpose_walker](https://x.com/purpose_walker)
+- 💬 Discord — `purpose_walker`
 - 🐙 GitHub — [@purposewalks9](https://github.com/purposewalks9)
 
 ---
